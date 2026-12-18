@@ -1,0 +1,34 @@
+{
+  "name": "fairmailer-smtp",
+  "version": "0.1.0",
+  "description": "Zero-dependency local/sidecar SMTP-to-HTTP relay bridge for FairMailer (WordPress, Supabase, Ghost, n8n, Laravel, Rails).",
+  "type": "module",
+  "bin": {
+    "fairmailer-smtp": "bin/fairmailer-smtp.mjs"
+  },
+  "files": [
+    "bin/fairmailer-smtp.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20.3"
+  },
+  "keywords": [
+    "smtp",
+    "smtp-relay",
+    "fairmailer",
+    "email",
+    "transactional-email",
+    "wordpress",
+    "supabase"
+  ],
+  "license": "MIT",
+  "homepage": "https://fairmailer.com/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fairmailer/fairmailer-smtp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fairmailer/fairmailer-smtp/issues"
+  }
+}
